@@ -9,7 +9,6 @@ Pod::Spec.new do |s|
   s.platform     = :ios, '11.0'
   s.source       = { :git => 'https://github.com/thanhnmit91/BSImagePicker-Custom.git', :branch => 'main' }
 
-  # 🔥 tránh duplicate file
   s.source_files = [
     'Sources/Scene/**/*.swift',
     'Sources/View/**/*.swift',
@@ -18,4 +17,7 @@ Pod::Spec.new do |s|
 
   s.requires_arc = true
   s.frameworks   = ['UIKit', 'Photos']
+
+  # 🔥 BẮT BUỘC PHẢI CÓ
+  s.swift_version = '5.0'
 end
